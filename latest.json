@@ -1,0 +1,4 @@
+{
+ "manifest": "{\"app\":\"OptiGrain\",\"version\":\"2.0.23\",\"date\":\"2026-12-02T09:08:23.428Z\",\"notes\":[\"One-click updates: Install update now in the supplier portal\",\"Save as new job for staff (Project setup)\",\"Bigger, bold headings in all portals\",\"Demo Supplier only for the owner\",\"Save as default is back for OptiGrainPro\"],\"files\":[{\"name\":\"OptiGrain.html\",\"path\":\"v2.0.23/OptiGrain.html.enc\",\"sha256\":\"536806f57bac5cb8d3bc0c86d0f050d5e6e2f2cb2459ecb78235ed6225d49311\",\"size\":674736},{\"name\":\"server.js\",\"path\":\"v2.0.23/server.js.enc\",\"sha256\":\"612a95b1c9308063b3c68400912021579967c5755a8083333ec5306646db8127\",\"size\":26058},{\"name\":\"OptiGrain.ico\",\"path\":\"v2.0.23/OptiGrain.ico.enc\",\"sha256\":\"6657fcd44a99447d00627e5078fc0ebff25fb102db5f30350475665fbf0fe8a7\",\"size\":94478}]}",
+ "sig": "5frvfKgY+5m+Ubx8LKD49WThgTgqEj4LzIS0lgTrVxCqUhenW88Xu74/oIRBTjsw7TT5wRYUGT6fb7dtoU68AQ=="
+}
